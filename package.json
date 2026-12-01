@@ -1,0 +1,17 @@
+{
+  "name": "zaka-sales-logger",
+  "version": "1.0.0",
+  "description": "Sales logger for Musashi Japan Kiyomizu-zaka store",
+  "license": "ISC",
+  "author": "James Hecking",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "@babel/cli": "^8.1.4",
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4"
+  }
+}
