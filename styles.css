@@ -11,5 +11,52 @@ h1 {
 }
 
 table {
+  table-layout: fixed;
+  width: 90%;
+  margin: 10px auto;
+  border-collapse: collapse;
   background-color: whitesmoke;
+}
+
+th,
+td {
+  padding: 0.6em;
+  text-align: center;
+  border: 1px solid black;
+  overflow-wrap: break-word;
+}
+
+th {
+  background-color: lightgray;
+}
+
+td {
+  background-color: whitesmoke;
+}
+
+caption {
+  color: whitesmoke;
+}
+
+button {
+  background-color: whitesmoke;
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.logButton:hover {
+  background-color: white;
+  transform: translateY(-2px);
+}
+
+.logButton:active {
+  transform: translateY(0);
+}
+
+.titleAndButton {
+  display: grid;
+  place-items: center;
+  height: 175px;
 }

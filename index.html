@@ -25,18 +25,35 @@
     <script src="index.js"></script>
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
-    <h1>ZAKA SALES LOGGER</h1>
-    <button onclick="logSale()">Log Sale</button>
+    <div class="titleAndButton">
+      <h1>ZAKA SALES LOGGER</h1>
+      <button class="logButton" onclick="logSale()">New Sale</button>
+    </div>
+
     <hr />
+    <br />
+
     <table id="salesLog">
+      <caption>
+        SALES DATA
+      </caption>
       <tr>
         <th>Date</th>
-        <th>Name</th>
+        <th>Salesperson</th>
         <th>SKU</th>
-        <th>Price&yen;</th>
+        <th>Price &yen</th>
         <th>Quantity</th>
-        <th>Order#</th>
+        <th>Order #</th>
+      </tr>
+      <tr>
+        <td>e.g. 12/1</td>
+        <td>e.g. James</td>
+        <td>e.g. H123-1</td>
+        <td>e.g. 123,345</td>
+        <td>e.g. 1</td>
+        <td>e.g. 123456</td>
       </tr>
     </table>
   </body>
